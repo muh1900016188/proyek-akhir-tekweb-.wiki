@@ -2,10 +2,14 @@ Welcome to the proyek-akhir-tekweb- wiki!
 pekan 1
 membuat perencanaan aplikasi apa dan yang akan di buat 
 pekan 2
-sudah mulai ngoding untuk tampilan awal 
-pekan 3 dan ke 4
-ngoding untuk tahap pertengahan atau isi aplikasinya apa saja 
-pekan 5 dan ke 6
-sudah mulai masukan fitur-fitur apa saja yang akan di masukan ke dalam apikasi yang kita buat
-pekan 7
-tahap finishing atau tahap terakhir pada pembuatan aplikasi sekaligus menjadi pekan terakhir untuk pengecekan 
+Membuat halaman login  
+pekan 3 
+Membuat layouting pada halaman login dan username 
+pekan 4
+Membuat layouting pada halaman login memunculkan username dan password
+pekan 5 
+Membuat layouting pada halaman belajar
+pekan 6
+Koneksikan project dengan data.
+Pekan 7
+Menerapkan autitentikasi dan cek project.
